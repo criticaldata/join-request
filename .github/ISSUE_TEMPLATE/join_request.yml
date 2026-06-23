@@ -1,0 +1,54 @@
+name: Join Request
+description: Request to join the Criticaldata GitHub organization
+title: "[Join Request] YOUR_GITHUB_USERNAME"
+labels: ["join-request"]
+assignees: []
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for your interest in joining Criticaldata!
+        
+        **Before filling this out**, please make sure you've completed the private form first:
+        👉 [Submit your name and email here](https://forms.gle/aU55MQHjxBCvCxjA6)
+        
+        Then fill in the details below so admins can action your request.
+
+  - type: input
+    id: github_username
+    attributes:
+      label: GitHub Username
+      description: Your GitHub username (e.g. @yourname)
+      placeholder: "@yourname"
+    validations:
+      required: true
+
+  - type: textarea
+    id: repos_needed
+    attributes:
+      label: Repos you need access to
+      description: List the repositories you need access to. If you're not sure, write "unsure" and an admin will follow up.
+      placeholder: |
+        e.g.
+        - Criticaldata/repo-name-1
+        - Criticaldata/repo-name-2
+    validations:
+      required: true
+
+  - type: textarea
+    id: reason
+    attributes:
+      label: Reason for access
+      description: Briefly describe your role and why you need access.
+      placeholder: e.g. I'm a new research assistant working on the X project and need access to review and submit PRs.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirm_form
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have submitted my name and email via the private form linked above
+          required: true
