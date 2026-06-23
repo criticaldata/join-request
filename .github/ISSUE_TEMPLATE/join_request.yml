@@ -2,7 +2,7 @@ name: Join Request
 description: Request to join the Criticaldata GitHub organization
 title: "[Join Request] YOUR_GITHUB_USERNAME"
 labels: ["join-request"]
-assignees: []
+assignees: ["kepaik"]
 
 body:
   - type: markdown
